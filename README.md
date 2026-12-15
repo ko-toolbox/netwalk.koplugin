@@ -1,5 +1,7 @@
 # netwalk.koplugin
 
+[![Release](https://github.com/ko-toolbox/netwalk.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/netwalk.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/netwalk.koplugin?label=version)](https://github.com/ko-toolbox/netwalk.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 Net (also known as NetWalk), after Simon Tatham's puzzle, for
 [KOReader](https://github.com/koreader/koreader).
 
